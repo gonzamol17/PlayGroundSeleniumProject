@@ -10,7 +10,7 @@
 
     <test name="Suite 1">
         <classes>
-            <class name="org.Test.test_doLogin"></class>
+            <class name="org.Test.TestVerifyTheBackgroundColorForSelectedItem"></class>
         </classes>
 
     </test>

@@ -8,7 +8,7 @@
             </run>
         </groups>
         <classes>
-             <class name="org.Test.test_doLogin"></class>
+             <class name="org.Test.TestDoLogin"></class>
 
         </classes>
      </test>

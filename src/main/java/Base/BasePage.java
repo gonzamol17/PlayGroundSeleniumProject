@@ -1,10 +1,9 @@
 package Base;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
+import org.openqa.selenium.*;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
@@ -34,5 +33,50 @@ public abstract class BasePage {
     protected void waitForText(By locator, String text) {
         wait.until(ExpectedConditions.textToBePresentInElementLocated(locator, text));
     }
+
+    protected void scrollToElement(WebElement element) {
+        ((JavascriptExecutor) driver)
+                .executeScript("arguments[0].scrollIntoView({behavior:'smooth', block:'center'});", element);
+    }
+
+    protected boolean isElementVisible(WebElement element) {
+        try {
+            waitForVisibility(element);
+            return element.isDisplayed();
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    protected boolean isElementCovered(WebElement element) {
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+
+        return (Boolean) js.executeScript(
+                "var e = arguments[0];" +
+                        "var r = e.getBoundingClientRect();" +
+                        "return document.elementFromPoint(" +
+                        "  r.left + r.width/2, r.top + r.height/2" +
+                        ") !== e;",
+                element
+        );
+    }
+
+    // Esperar a que aparezca un texto dentro de un WebElement
+    protected void waitForText(WebElement element, String text) {
+        wait.until(ExpectedConditions.textToBePresentInElement(element, text));
+    }
+
+    protected void waitForOptionInDropdown(String optionText) {
+        wait.until(driver -> {
+            JavascriptExecutor js = (JavascriptExecutor) driver;
+            return (Boolean) js.executeScript(
+                    "return Array.from(document.querySelectorAll('#input-zone option'))" +
+                            ".some(option => option.textContent.trim() === arguments[0]);",
+                    optionText
+            );
+        });
+    }
+
+
 
 }

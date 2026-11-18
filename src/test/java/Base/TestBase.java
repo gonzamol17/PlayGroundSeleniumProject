@@ -13,7 +13,9 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.firefox.FirefoxOptions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
@@ -47,7 +49,7 @@ public class TestBase {
             driver.get(config.getProperty("testsiteurl1"));
             log.debug("Navigated to: " + config.getProperty("testsiteurl1"));
 
-            driver.manage().window().maximize();
+            //driver.manage().window().maximize();
             driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
             wait = new WebDriverWait(driver, Duration.ofSeconds(5));
         }
@@ -78,16 +80,24 @@ public class TestBase {
                 WebDriverManager.chromedriver().setup();
                 ChromeOptions chromeOptions = new ChromeOptions();
                 // chromeOptions.addArguments("--headless"); // descomentar si se quiere headless
+                chromeOptions.addArguments("--start-maximized");
+                //chromeOptions.addArguments("--remote-debugging-port=0");
+                //chromeOptions.addArguments("--disable-extensions");
+                //chromeOptions.addArguments("--disable-notifications");
                 log.debug("Chrome launched!!!");
                 return new ChromeDriver(chromeOptions);
 
             case "firefox":
                 WebDriverManager.firefoxdriver().setup();
+                FirefoxOptions firefoxOptions = new FirefoxOptions();
+                firefoxOptions.addArguments("--start-maximized");
                 log.debug("Firefox launched!!!");
                 return new FirefoxDriver();
 
             case "edge":
                 WebDriverManager.edgedriver().setup();
+                EdgeOptions edgeOptions = new EdgeOptions();
+                edgeOptions.addArguments("--start-maximized");
                 log.debug("Edge launched!!!");
                 return new EdgeDriver();
 
@@ -113,8 +123,8 @@ public class TestBase {
         JsonDataReader data = new JsonDataReader(jsonPath);
 
         lp.doLoginSuccess(
-                data.getUsername(0),
-                data.getPassword(0)
+                data.getUsername(1),
+                data.getPassword(1)
         );
         return new MyAccountPage(driver);
     }

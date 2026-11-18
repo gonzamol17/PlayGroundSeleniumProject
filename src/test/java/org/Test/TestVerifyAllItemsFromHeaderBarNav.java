@@ -10,7 +10,7 @@ import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 
-public class test_VerifyAllItemsFromHeaderBarNav extends TestBase {
+public class TestVerifyAllItemsFromHeaderBarNav extends TestBase {
 
     MyAccountPage map;
     HeaderBarNav hbn;

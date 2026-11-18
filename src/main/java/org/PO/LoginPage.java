@@ -1,6 +1,7 @@
 package org.PO;
 
 import Base.BasePage;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -10,7 +11,7 @@ public class LoginPage extends BasePage {
     WebElement txtEmail;
     @FindBy(id="input-password")
     WebElement txtPassword;
-    @FindBy(css="input[type='submit']")
+    @FindBy(css="button[class='btn btn-primary']")
     WebElement loginBtn;
 
 
@@ -21,6 +22,12 @@ public class LoginPage extends BasePage {
     public HomePage doLoginSuccess(String username, String password){
         waitForVisibility(txtEmail).sendKeys(username);
         waitForVisibility(txtPassword).sendKeys(password);
+        // Desplazar el botón al centro de la pantalla
+        ((JavascriptExecutor) driver).executeScript(
+                "arguments[0].scrollIntoView({block: 'center'});",
+                loginBtn
+        );
+
         waitForClickable(loginBtn).click();
         return new HomePage(driver);
     }

@@ -7,15 +7,16 @@ import org.testng.annotations.Test;
 
 import java.io.IOException;
 
-public class test_doSuccessLogin extends TestBase {
+public class TestDoSuccessLogin extends TestBase {
 
     MyAccountPage map;
+
     @Test
     public void doSuccessLogin() throws InterruptedException, IOException {
 
         map = loginAsDefaultUser();
-        Assert.assertEquals(map.getMyAccountTitle(), "My Account");
-        Thread.sleep(6000);
+        Assert.assertEquals(OR.getProperty("TITLE_MY_ACCOUNT"), map.getMyAccountTitle());
+        Thread.sleep(1000);
 
     }
 }
