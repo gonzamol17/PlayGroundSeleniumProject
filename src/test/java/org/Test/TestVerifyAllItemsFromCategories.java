@@ -10,20 +10,19 @@ import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 
-public class TestVerifyAllItemsFromAllCategories extends TestBase {
+public class TestVerifyAllItemsFromCategories extends TestBase {
 
     MyAccountPage map;
     HeaderBarNav hbn;
 
     @Test
-    public void verifyAllItemsFromAllCategories() throws InterruptedException, IOException {
+    public void verifyAllItemsFromByCategories() throws InterruptedException, IOException {
 
         hbn = new HeaderBarNav(driver);
         hbn.selectAllCategoriesDropdown();
         List<String> expectedHeadersTitles = Arrays.asList(
-                "All Categories",
                 "Desktops",
-                "Laptops",
+                "Laptops & Notebooks",
                 "Components",
                 "Tablets",
                 "Software",
@@ -31,8 +30,8 @@ public class TestVerifyAllItemsFromAllCategories extends TestBase {
                 "Cameras",
                 "MP3 Players"
         );
-        hbn.getAllItemsFromCategoriesDropdown();
-        Assert.assertEquals(expectedHeadersTitles, hbn.getAllItemsFromCategoriesDropdown());
+        hbn.selectShopByCategoryOption();
+        Assert.assertEquals(expectedHeadersTitles, hbn.getAllItemsFromShopByCategoriesDropdown());
         Thread.sleep(1000);
 
     }

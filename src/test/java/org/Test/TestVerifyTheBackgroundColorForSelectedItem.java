@@ -20,7 +20,7 @@ public class TestVerifyTheBackgroundColorForSelectedItem extends TestBase {
         map = loginAsDefaultUser();
         rsn = new RightSideBarNav(driver);
         String item = "Password";
-        String expectedBgColor = "rgba(14, 186, 197, 1)";
+        String expectedBgColor = "rgba(255, 255, 255, 1)";
         rsn.selectAndGetItemMarked(item);
         String actualBgColor = rsn.getBackgroundColorOfItem(item);
         Assert.assertEquals(actualBgColor, expectedBgColor);

@@ -11,7 +11,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class RightSideBarNav extends BasePage {
-    @FindBy(xpath="//a[contains(text(),'Logout')]")
+
+    @FindBy(xpath="//a[normalize-space()='Logout']")
     WebElement logoutItem;
     @FindBy(css = "div.list-group.mb-3>a")
     List<WebElement> allItemsFromRightSideBar;
@@ -23,7 +24,8 @@ public class RightSideBarNav extends BasePage {
     }
 
     public void doLogout(){
-        logoutItem.click();
+        scrollToElementSpecialCase(logoutItem);
+        waitForClickable(logoutItem).click();
     }
 
     public List<String> getAllItemsFromRightSideBar() {
@@ -38,13 +40,12 @@ public class RightSideBarNav extends BasePage {
     public void selectAndGetItemMarked(String itemName){
         By itemLocator = By.xpath("//div[contains(@class,'list-group')]//a[normalize-space()='" + itemName + "']");
         driver.findElement(itemLocator).click();
-        wait.until(ExpectedConditions.attributeContains(itemLocator, "class", "active"));
+
     }
 
     public String getBackgroundColorOfItem(String itemName) {
         By itemLocator = By.xpath("//div[contains(@class,'list-group')]//a[normalize-space()='" + itemName + "']");
-        return driver.findElement(itemLocator)
-                .getCssValue("background-color");
+        return driver.findElement(itemLocator).getCssValue("background-color");
     }
 
 

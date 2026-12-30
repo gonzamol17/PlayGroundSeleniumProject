@@ -25,9 +25,6 @@ public class MyAccountPage extends BasePage {
 
 
 
-
-
-
     public MyAccountPage(WebDriver driver){
         super(driver);
     }
@@ -45,10 +42,6 @@ public class MyAccountPage extends BasePage {
         return itemsFromMyAccount;
     }
 
-    public AffiliateAccountPage selectAffiliateAccountLink() {
-        affiliateAccountLink.click();
-        return new AffiliateAccountPage(driver);
-    }
 
     public void selectEditAffiliateAccountLink() {
         editAffiliateAccountLink.click();

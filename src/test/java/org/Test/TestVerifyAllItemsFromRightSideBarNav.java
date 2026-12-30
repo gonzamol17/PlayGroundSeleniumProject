@@ -21,6 +21,7 @@ public class TestVerifyAllItemsFromRightSideBarNav extends TestBase {
     public void verifyAfterLoginToCheckAllItemsFromRightSideBarNav() throws InterruptedException, IOException {
 
         map = loginAsDefaultUser();
+        Thread.sleep(1000);
         rsn = new RightSideBarNav(driver);
         List<String> expectedItemsFromRightSideBar = new ArrayList<>(Arrays.asList(
                 "My Account",
@@ -30,10 +31,6 @@ public class TestVerifyAllItemsFromRightSideBarNav extends TestBase {
                 "Wish List",
                 "Notification",
                 "Order History",
-                "Downloads",
-                "Recurring payments",
-                "Reward Points",
-                "Returns",
                 "Transactions",
                 "Newsletter",
                 "Logout"

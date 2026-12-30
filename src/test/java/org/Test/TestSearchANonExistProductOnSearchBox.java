@@ -22,6 +22,7 @@ public class TestSearchANonExistProductOnSearchBox extends TestBase {
 
         hbn = new HeaderBarNav(driver);
         hbn.searchANonExistProduct("Robertito");
+        hbn.selectTheSearchBtn();
         rs = new ResultSearchPage(driver);
         Assert.assertEquals(OR.getProperty("SEARCH_NO_RESULTS_MESSAGE"), rs.getResultSearch());
         Thread.sleep(2000);

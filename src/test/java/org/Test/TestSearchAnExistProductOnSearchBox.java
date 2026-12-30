@@ -19,10 +19,11 @@ public class TestSearchAnExistProductOnSearchBox extends TestBase {
     public void searchANonExistProductOnSearchBox() throws InterruptedException, IOException {
 
         hbn = new HeaderBarNav(driver);
+        map = loginAsDefaultUser();
         String product = "iPod Nano";
         hbn.searchAParticularProduct(product);
-        Assert.assertEquals(hbn.getAllItemsListedFromSearchBox(),4);
         hbn.selectTheSearchBtn();
+        Assert.assertEquals(hbn.getAllItemsListedFromSearchBox(),4);
         Assert.assertTrue(hbn.allResultsContainSearchWord(product));
         Thread.sleep(2000);
 

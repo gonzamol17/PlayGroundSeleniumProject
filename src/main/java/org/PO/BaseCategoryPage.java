@@ -2,6 +2,7 @@ package org.PO;
 
 import Base.BasePage;
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -12,15 +13,14 @@ import java.util.List;
 
 public class BaseCategoryPage extends BasePage {
 
-    @FindBy(css="h1[class='h4']")
+    @FindBy(css="div[id='content'] h1")
     WebElement categoryTitle;
-    @FindBy(id="input-sort-212403")
+    @FindBy(id="input-sort")
     WebElement sortDropdown;
     @FindBy(css = "a.text-ellipsis-2")
     List<WebElement> allProductsName;
     @FindBy(xpath="//a[normalize-space()='>']")
     WebElement nextPageButton;
-
 
 
 
@@ -56,7 +56,12 @@ public class BaseCategoryPage extends BasePage {
 
     public void goToNextPage() {
 
-        nextPageButton.click();
+        ((JavascriptExecutor) driver).executeScript(
+                "arguments[0].scrollIntoView({behavior: 'instant', block: 'center'});",
+                nextPageButton
+        );
+
+        waitForClickable(nextPageButton).click();
     }
 
     public List<String> getAllProductsName() {

@@ -23,22 +23,22 @@ public class TestVerifyOneProductAndSortByNameAsc extends TestBase {
     @Test
     public void verifyOneProductAndSortByNameAsc() throws InterruptedException, IOException {
 
-        map = new MyAccountPage(driver);
+        map = loginAsDefaultUser();
         hbn = new HeaderBarNav(driver);
         sp = new SoftwarePage(driver);
-        map = loginAsDefaultUser();
+        hbn.selectTheLambdaTestIcon();
         hbn.selectShopByCategoryOption();
-        String product = "Software";
-        hbn.verifyIfOneCategoryIsPresentFromShopByCategory(product);
+        String product = "Tablets";
+        Assert.assertTrue(hbn.verifyIfOneCategoryIsPresentFromShopByCategory(product),"The category was not found: " + product);
         Assert.assertEquals(sp.getCategoryTitle(), product);
         sp.sortBy("Name (A - Z)");
         System.out.println(sp.getAllProductsName());
         List<String> actualProductsName = sp.getAllProductsName();
         List<String> expectedProductsName = new ArrayList<>(actualProductsName);
-        //Collections.sort(expectedProductsName, Collections.reverseOrder());
+        Collections.sort(expectedProductsName, Collections.reverseOrder());
         Collections.sort(expectedProductsName);
         Assert.assertEquals(actualProductsName, expectedProductsName);
-        Thread.sleep(1000);
+        //Thread.sleep(1000);
 
     }
 }

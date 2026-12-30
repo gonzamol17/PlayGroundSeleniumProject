@@ -13,14 +13,14 @@ public class HomePage extends BasePage {
     WebElement modalCookies;
     @FindBy(xpath = "//a[contains(text(),'Sliders')]")
     WebElement btn_Sliders;
-    @FindBy(xpath = "//p[normalize-space()='© LambdaTest - Powered by OpenCart']")
+    @FindBy(xpath = "//h3[normalize-space()='Stay in the loop']")
     WebElement footerElement;
-    @FindBy(css = "i.fas.fa-chevron-up")
-    WebElement chevronUpToTop;
     @FindBy(css = "#mz-carousel-218380 > a.carousel-control-next")
     WebElement nextSliderButton;
     @FindBy(css = "[data-target='#mz-carousel-218380']")
     List<WebElement> allSlidersItems;
+    @FindBy(xpath = "//div[@class='pg-announce']")
+    WebElement titleFromHomePage;
 
 
 
@@ -31,30 +31,12 @@ public class HomePage extends BasePage {
     }
 
 
-    public void selectHover(){
-        //btn_Hover.click();
-    }
-
-    public void selectAds(){
-       // waitForClickable(btn_Ads).click();
-
-    }
-
-    public void selectGestures(){
-       //waitForClickable(btn_Gestures).click();
-
-    }
-
     public void scrollToFooter() {
         scrollToElement(footerElement);
     }
 
     public boolean isFooterVisible() {
         return isElementVisible(footerElement);
-    }
-
-    public void clickOverChevronUpToTop(){
-        chevronUpToTop.click();
     }
 
     public void moveToTheNextSlider(){
@@ -67,6 +49,10 @@ public class HomePage extends BasePage {
 
     public int getSliderCount() {
         return allSlidersItems.size();
+    }
+
+    public void scrollToHeaderTitle() {
+        scrollToElementOnTop(titleFromHomePage);
     }
 
 }

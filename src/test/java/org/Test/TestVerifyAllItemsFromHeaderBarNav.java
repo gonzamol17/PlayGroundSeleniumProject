@@ -21,7 +21,7 @@ public class TestVerifyAllItemsFromHeaderBarNav extends TestBase {
         hbn = new HeaderBarNav(driver);
         List<String> headerTitles  = hbn.getAllItemsFromHeader();
         Assert.assertEquals(headerTitles.size(), 6, "La cantidad de items en el Header no coincide");
-        List<String> expectedHeadersTitles = Arrays.asList("Home","Special Hot","Blog","Mega Menu","AddOns Featured","My account");
+        List<String> expectedHeadersTitles = Arrays.asList("Home","Special HOT","Blog","Mega Menu","AddOns FEATURED","My account");
         // Verificar que todos los títulos coinciden en orden
         Assert.assertEquals(headerTitles,  expectedHeadersTitles);
         Thread.sleep(1000);

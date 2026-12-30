@@ -23,16 +23,12 @@ public class TestVerifyAllItemsFromMyAccount extends TestBase {
                 "Modify your address book entries",
                 "Modify your wish list",
                 "Subscribe / unsubscribe to newsletter",
+                "Stored payment methods",
                 "View your order history",
-                "Downloads",
-                "Your Reward Points",
-                "View your return requests",
-                "Your Transactions",
-                "Register for an affiliate account",
-                "Recurring payments"
+                "Your Transactions"
 
         );
-        //Assert.assertEquals(map.getAllItemsFromMyAccount(),  expectedItemsFromMyAccount);
+        Assert.assertEquals(map.getAllItemsFromMyAccount(),  expectedItemsFromMyAccount);
         Assert.assertEqualsNoOrder(map.getAllItemsFromMyAccount(),  expectedItemsFromMyAccount);
         Thread.sleep(1000);
 

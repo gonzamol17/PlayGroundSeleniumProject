@@ -606,3 +606,786 @@
 16/11/2026 12:57:09  INFO WebDriverManager:1268 - Using chromedriver 157.0.8103.78 (resolved driver for Chrome 157)
 16/11/2026 12:57:09  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\157.0.8103.78\chromedriver.exe
 16/11/2026 12:57:29  INFO TestBase:114 - Browser closed and test execution completed
+09/12/2026 16:21:45  INFO TestBase:61 - Log4j configured successfully
+09/12/2026 16:21:45  INFO TestBase:71 - Properties loaded successfully
+09/12/2026 16:21:55  WARN VersionDetector:135 - Exception reading CfT URL ('https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions-with-downloads.json') to get version of chromedriver (Host desconocido (googlechromelabs.github.io))
+09/12/2026 16:21:55  WARN VersionDetector:184 - Exception reading https://googlechromelabs.github.io/chrome-for-testing/LATEST_RELEASE_STABLE to get latest version of chromedriver (googlechromelabs.github.io)
+09/12/2026 16:21:55  WARN WebDriverManager:1476 - There was an error managing chromedriver (latest version) (googlechromelabs.github.io) ... trying again using latest driver stored in cache
+09/12/2026 16:21:55  WARN VersionDetector:135 - Exception reading CfT URL ('https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions-with-downloads.json') to get version of chromedriver (googlechromelabs.github.io)
+09/12/2026 16:21:55  WARN VersionDetector:184 - Exception reading https://googlechromelabs.github.io/chrome-for-testing/LATEST_RELEASE_STABLE to get latest version of chromedriver (googlechromelabs.github.io)
+09/12/2026 16:21:55 ERROR WebDriverManager:1465 - There was an error managing chromedriver (latest version) (googlechromelabs.github.io)
+java.net.UnknownHostException: googlechromelabs.github.io
+	at java.base/java.net.InetAddress$CachedLookup.get(InetAddress.java:988)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1818)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1688)
+	at org.apache.hc.client5.http.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:61)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:169)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:490)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:150)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:183)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at io.github.bonigarcia.wdm.online.HttpClient.execute(HttpClient.java:151)
+	at io.github.bonigarcia.wdm.online.Parser.parseJson(Parser.java:54)
+	at io.github.bonigarcia.wdm.managers.ChromeDriverManager.getDriverUrls(ChromeDriverManager.java:127)
+	at io.github.bonigarcia.wdm.WebDriverManager.createUrlHandler(WebDriverManager.java:1487)
+	at io.github.bonigarcia.wdm.WebDriverManager.download(WebDriverManager.java:1317)
+	at io.github.bonigarcia.wdm.WebDriverManager.manage(WebDriverManager.java:1222)
+	at io.github.bonigarcia.wdm.WebDriverManager.fallback(WebDriverManager.java:1482)
+	at io.github.bonigarcia.wdm.WebDriverManager.handleException(WebDriverManager.java:1460)
+	at io.github.bonigarcia.wdm.WebDriverManager.manage(WebDriverManager.java:1228)
+	at io.github.bonigarcia.wdm.WebDriverManager.setup(WebDriverManager.java:429)
+	at Base.TestBase.initDriver(TestBase.java:80)
+	at Base.TestBase.setUp(TestBase.java:48)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+09/12/2026 16:25:50  INFO TestBase:61 - Log4j configured successfully
+09/12/2026 16:25:50  INFO TestBase:71 - Properties loaded successfully
+09/12/2026 16:26:00  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.59\chromedriver.exe
+09/12/2026 16:29:51  INFO TestBase:61 - Log4j configured successfully
+09/12/2026 16:29:51  INFO TestBase:71 - Properties loaded successfully
+09/12/2026 16:29:54  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.59 (resolved driver for Chrome 159)
+09/12/2026 16:29:54  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.59\chromedriver.exe
+09/12/2026 16:30:03  INFO TestBase:114 - Browser closed and test execution completed
+09/12/2026 16:42:52  INFO TestBase:61 - Log4j configured successfully
+09/12/2026 16:42:52  INFO TestBase:71 - Properties loaded successfully
+09/12/2026 16:42:53  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.59 (resolved driver for Chrome 159)
+09/12/2026 16:42:53  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.59\chromedriver.exe
+09/12/2026 16:42:59  INFO TestBase:114 - Browser closed and test execution completed
+09/12/2026 16:44:44  INFO TestBase:61 - Log4j configured successfully
+09/12/2026 16:44:44  INFO TestBase:71 - Properties loaded successfully
+09/12/2026 16:44:45  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.59 (resolved driver for Chrome 159)
+09/12/2026 16:44:45  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.59\chromedriver.exe
+09/12/2026 16:44:51  INFO TestBase:114 - Browser closed and test execution completed
+09/12/2026 17:19:53  INFO TestBase:61 - Log4j configured successfully
+09/12/2026 17:19:53  INFO TestBase:71 - Properties loaded successfully
+09/12/2026 17:19:54  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.59 (resolved driver for Chrome 159)
+09/12/2026 17:19:54  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.59\chromedriver.exe
+09/12/2026 17:20:01  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 12:51:51  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 12:51:51  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 12:51:53  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 12:51:54  INFO Downloader:129 - Downloading https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/win64/chromedriver-win64.zip
+18/12/2026 12:51:56  INFO Downloader:190 - Extracting driver from compressed file chromedriver-win64.zip
+18/12/2026 12:51:57  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 12:52:07  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 12:52:15  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 12:52:15  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 12:52:15  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 12:52:15  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 12:52:24  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:40:52  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:40:52  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:40:52  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:40:53  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:41:00  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:48:00  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:48:00  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:48:01  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:48:01  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:48:06  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:48:54  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:48:54  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:48:55  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:48:55  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:49:10  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:52:17  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:52:17  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:52:18  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:52:19  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:52:43  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:52:56  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:52:56  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:52:56  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:52:56  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:53:10  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:54:47  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:54:47  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:54:48  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:54:48  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:54:51  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:55:33  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:55:33  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:55:34  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:55:34  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:55:47  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:56:27  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:56:27  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:56:27  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:56:27  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:56:41  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:57:55  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:57:55  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:57:56  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:57:56  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:58:10  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:59:19  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:59:19  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:59:19  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:59:19  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:59:33  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 13:59:40  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 13:59:40  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 13:59:41  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 13:59:41  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 13:59:56  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:03:08  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:03:08  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:03:09  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:03:09  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:03:25  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:03:30  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:03:30  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:03:30  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:03:31  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:03:44  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:03:51  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:03:51  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:03:52  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:03:52  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:04:13  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:05:14  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:05:14  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:05:15  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:05:15  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:05:38  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:05:46  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:05:46  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:05:46  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:05:46  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:06:03  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:06:11  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:06:11  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:06:11  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:06:12  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:06:43  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:10:56  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:10:56  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:10:57  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:10:57  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:11:15  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:12:45  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:12:45  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:12:45  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:12:45  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:12:54  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:13:01  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:13:01  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:13:02  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:13:02  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:13:10  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:13:48  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:13:48  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:13:49  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:13:49  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:14:02  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:14:22  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:14:22  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:14:23  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:14:23  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:14:37  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:16:19  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:16:19  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:16:20  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:16:20  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:16:27  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:16:57  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:16:57  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:16:57  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:16:57  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:17:13  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:21:36  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:21:36  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:21:37  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:21:37  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:21:52  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:30:38  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:30:38  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:30:38  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:30:38  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:30:56  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:32:49  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:32:49  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:32:50  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:32:50  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:33:00  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 14:45:45  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 14:45:45  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 14:45:45  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 14:45:45  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 14:46:09  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:01:03  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:01:03  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:01:04  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:01:05  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:01:08  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:01:36  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:01:36  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:01:36  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:01:36  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:01:40  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:02:18  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:02:18  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:02:19  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:02:19  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:02:23  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:02:38  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:02:38  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:02:39  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:02:39  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:02:53  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:05:23  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:05:23  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:05:24  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:05:24  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:05:28  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:05:46  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:05:46  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:05:46  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:05:46  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:05:50  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:06:09  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:06:09  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:06:10  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:06:10  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:06:15  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:06:27  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:06:27  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:06:27  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:06:27  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:06:35  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:07:09  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:07:09  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:07:10  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:07:10  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:07:18  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:09:41  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:09:41  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:09:42  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:09:42  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:09:52  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:11:20  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:11:20  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:11:20  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:11:20  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:11:26  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:12:38  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:12:38  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:12:39  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:12:39  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:12:44  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:14:54  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:14:54  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:14:54  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:14:54  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:15:02  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:15:22  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:15:22  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:15:23  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:15:23  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:15:31  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:15:43  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:15:43  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:15:43  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:15:43  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:15:57  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:17:21  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:17:21  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:17:21  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:17:21  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:17:35  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:21:13  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:21:13  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:21:14  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:21:14  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:21:37  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:24:37  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:24:37  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:24:37  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:24:37  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:24:44  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:26:39  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:26:39  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:26:39  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:26:39  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:26:46  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:27:37  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:27:37  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:27:38  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:27:38  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:27:45  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:28:00  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:28:00  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:28:00  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:28:01  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:28:08  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:28:18  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:28:18  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:28:18  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:28:18  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:28:34  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:31:11  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:31:11  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:31:12  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:31:12  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:31:20  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:32:32  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:32:32  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:32:33  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:32:33  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:32:41  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:33:05  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:33:05  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:33:06  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:33:06  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:33:14  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:33:19  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:33:19  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:33:20  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:33:20  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:33:28  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:34:26  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:34:26  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:34:26  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:34:26  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:34:34  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:35:26  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:35:26  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:35:26  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:35:26  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:35:34  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:36:28  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:36:28  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:36:28  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:36:28  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:36:36  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:43:42  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:43:42  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:43:42  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:43:43  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:43:52  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:44:12  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:44:12  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:44:13  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:44:13  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:44:21  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:44:31  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:44:31  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:44:32  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:44:32  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:45:09  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:46:06  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:46:06  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:46:06  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:46:07  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:46:44  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:50:26  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:50:26  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:50:26  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:50:26  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:50:39  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:54:19  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:54:19  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:54:19  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:54:19  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:54:47  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:55:08  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:55:08  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:55:09  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:55:09  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:55:40  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:56:34  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:56:34  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:56:35  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:56:35  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:56:44  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:57:46  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:57:46  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:57:46  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:57:47  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:57:54  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:58:10  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:58:10  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:58:10  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:58:11  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:58:20  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 15:59:16  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 15:59:16  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 15:59:17  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 15:59:17  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 15:59:27  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:00:07  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:00:08  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:00:08  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:00:08  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:00:17  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:00:51  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:00:51  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:00:51  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:00:51  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:01:02  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:01:36  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:01:36  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:01:37  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:01:37  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:01:47  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:03:26  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:03:26  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:03:26  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:03:26  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:03:37  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:04:20  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:04:20  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:04:20  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:04:20  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:04:29  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:04:36  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:04:36  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:04:37  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:04:37  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:04:46  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:06:38  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:06:38  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:06:39  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:06:39  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:06:52  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:07:56  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:07:56  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:07:56  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:07:56  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:08:05  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:09:01  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:09:01  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:09:02  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:09:02  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:09:10  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:09:22  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:09:22  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:09:22  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:09:22  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:09:31  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:10:45  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:10:45  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:10:46  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:10:46  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:10:56  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:11:31  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:11:31  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:11:31  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:11:31  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:12:01  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:13:08  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:13:08  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:13:08  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:13:08  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:13:38  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:16:04  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:16:04  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:16:05  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:16:05  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:16:12  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:17:25  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:17:25  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:17:25  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:17:26  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:17:36  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:17:56  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:17:56  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:17:57  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:17:57  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:18:02  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:19:17  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:19:17  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:19:17  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:19:17  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:19:45  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:20:40  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:20:40  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:20:41  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:20:41  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:21:08  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:23:36  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:23:36  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:23:37  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:23:37  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:24:04  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:24:58  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:24:58  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:24:59  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:24:59  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:25:08  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:25:13  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:25:13  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:25:13  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:25:13  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:25:41  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:28:09  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:28:09  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:28:09  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:28:09  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:28:14  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:28:48  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:28:48  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:28:48  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:28:48  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:28:55  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:30:07  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:30:07  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:30:08  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:30:08  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:30:14  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:30:32  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:30:32  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:30:33  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:30:33  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:30:44  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:31:12  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:31:12  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:31:12  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:31:12  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:31:19  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:32:51  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:32:51  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:32:52  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:32:52  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:32:59  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:34:02  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:34:02  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:34:03  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:34:03  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:34:10  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:34:28  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:34:28  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:34:28  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:34:28  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:34:37  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:34:45  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:34:45  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:34:45  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:34:46  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:34:58  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:36:50  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:36:50  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:36:51  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:36:51  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:37:02  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:37:32  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:37:32  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:37:32  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:37:32  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:37:39  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:37:57  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:37:57  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:37:58  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:37:58  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:38:05  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:40:02  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:40:02  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:40:03  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:40:03  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:40:11  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:40:47  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:40:47  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:40:47  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:40:47  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:41:05  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:41:52  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:41:52  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:41:52  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:41:52  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:42:02  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:42:25  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:42:25  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:42:26  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:42:26  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:42:36  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:45:53  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:45:53  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:45:53  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:45:53  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:46:30  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:48:56  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:48:56  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:48:56  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:48:56  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:49:11  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:52:00  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:52:00  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:52:00  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:52:00  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:52:05  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:52:16  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:52:16  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:52:16  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:52:16  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:52:29  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:55:52  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:55:52  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:55:52  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:55:52  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:56:07  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 16:58:10  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 16:58:10  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 16:58:10  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 16:58:10  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 16:58:19  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 17:00:48  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 17:00:48  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 17:00:49  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 17:00:49  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 17:00:57  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 17:01:57  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 17:01:57  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 17:01:58  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 17:01:58  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 17:02:07  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 17:02:11  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 17:02:11  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 17:02:12  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 17:02:12  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 17:02:20  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 17:02:46  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 17:02:46  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 17:03:03  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 17:03:03  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 17:03:03  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 17:03:04  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 17:03:21  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 17:03:53  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 17:03:53  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 17:03:54  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 17:03:54  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 17:04:11  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 17:05:08  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 17:05:08  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 17:05:08  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 17:05:08  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 17:05:17  INFO TestBase:114 - Browser closed and test execution completed
+18/12/2026 17:05:26  INFO TestBase:61 - Log4j configured successfully
+18/12/2026 17:05:26  INFO TestBase:71 - Properties loaded successfully
+18/12/2026 17:05:27  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+18/12/2026 17:05:27  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+18/12/2026 17:05:41  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 10:56:24  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 10:56:24  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 10:56:26  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 10:56:26  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 10:56:35  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:17:28  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:17:28  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:17:28  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:17:28  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:17:37  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:17:44  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:17:44  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:17:44  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:17:44  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:17:52  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:24:51  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:24:51  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:24:51  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:24:51  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:24:59  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:25:40  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:25:40  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:25:41  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:25:41  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:25:49  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:29:19  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:29:19  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:29:19  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:29:19  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:29:26  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:30:01  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:30:01  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:30:02  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:30:02  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:30:19  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:32:36  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:32:36  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:32:36  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:32:36  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:32:53  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:33:31  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:33:31  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:33:31  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:33:31  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:33:39  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:33:54  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:33:54  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:33:54  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:33:54  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:34:03  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:34:16  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:34:16  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:34:17  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:34:17  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:34:25  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:37:07  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:37:07  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:37:07  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:37:07  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:37:15  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:37:52  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:37:52  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:37:52  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:37:52  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:38:00  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:38:49  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:38:49  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:38:49  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:38:49  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:38:56  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:41:13  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:41:13  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:41:14  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:41:14  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:41:24  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:41:36  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:41:36  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:41:36  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:41:36  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:41:46  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:42:30  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:42:30  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:42:30  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:42:31  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:42:40  INFO TestBase:114 - Browser closed and test execution completed
+30/12/2026 11:43:03  INFO TestBase:61 - Log4j configured successfully
+30/12/2026 11:43:03  INFO TestBase:71 - Properties loaded successfully
+30/12/2026 11:43:04  INFO WebDriverManager:1268 - Using chromedriver 159.0.8154.112 (resolved driver for Chrome 159)
+30/12/2026 11:43:04  INFO WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\gonza\.cache\selenium\chromedriver\win64\159.0.8154.112\chromedriver.exe
+30/12/2026 11:43:13  INFO TestBase:114 - Browser closed and test execution completed

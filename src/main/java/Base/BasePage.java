@@ -39,6 +39,17 @@ public abstract class BasePage {
                 .executeScript("arguments[0].scrollIntoView({behavior:'smooth', block:'center'});", element);
     }
 
+    protected void scrollToElementSpecialCase(WebElement element) {
+        ((JavascriptExecutor) driver)
+                .executeScript("arguments[0].scrollIntoView({behavior:'instant', block:'center'});", element);
+    }
+
+    protected void scrollToElementOnTop(WebElement element) {
+        ((JavascriptExecutor) driver)
+                .executeScript("arguments[0].scrollIntoView({behavior:'smooth', block:'start'});",
+                        element);
+    }
+
     protected boolean isElementVisible(WebElement element) {
         try {
             waitForVisibility(element);

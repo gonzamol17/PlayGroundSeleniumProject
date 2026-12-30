@@ -19,9 +19,10 @@ public class TestVerifyFooterAndHeaderElementDoingScroll extends TestBase {
         hp = new HomePage(driver);
         hp.scrollToFooter();
         Assert.assertTrue(hp.isFooterVisible());
-        hp.clickOverChevronUpToTop();
+        Thread.sleep(1000);
+        hp.scrollToHeaderTitle();
         hbn = new HeaderBarNav(driver);
-        Assert.assertTrue(hbn.isMainTitleVisible());
+        Assert.assertTrue(hbn.isIconLambdaTestVisible());
         Thread.sleep(3000);
 
     }

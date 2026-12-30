@@ -26,28 +26,26 @@ public class HeaderBarNav extends BasePage {
     WebElement loginOption;
     @FindBy(xpath = "//span[contains(text(),'Register')]")
     WebElement registerOption;
-    @FindBy(css = "ul.navbar-nav.horizontal>li.nav-item")
+    @FindBy(css = ".pg-nav-link")
     List<WebElement> allItemsFromHeader;
-    @FindBy(css="a[title='Poco Electro']")
-    WebElement mainTitleFromHome;
     @FindBy(xpath="(//button[@type='button'][normalize-space()='All Categories'])[1]")
     WebElement allCategoriesDropdown;
-    @FindBy(css = "div.dropdown-menu.dropdown-menu-left.show>a")
+    @FindBy(css = "div[class='pg-nav-shop-panel']>a")
     List<WebElement> allItemsFromCategoriesDropdown;
-    @FindBy(css="a.icon-left.both.text-reset")
+    @FindBy(css=".pg-nav-shop-btn")
     WebElement shopByCategoryOption;
-    @FindBy(css = "#mz-component-1626147655 li")
-    List<WebElement> allItemsFromShopByCategory;
-    @FindBy(css="img[alt='Poco Electro']")
-    WebElement itemVisible;
-    @FindBy(xpath="(//input[@placeholder='Search For Products'])[1]")
+
+    @FindBy(css="input[placeholder='Search For Products']")
     WebElement searchBox;
-    @FindBy(css="#search div.caption.pl-3 > h4 > a")
+    @FindBy(css="div[id='product-list']>div")
     List<WebElement>  listedProductsSearched;
-    @FindBy(css="button[class='type-text']")
+    @FindBy(xpath="//button[@type='submit']")
     WebElement searchBtn;
     @FindBy(css="a.text-ellipsis-2")
     List<WebElement>  resultsItemsSearched;
+    @FindBy(css="img[alt='LambdaTest Playground']")
+    WebElement iconLambdaTest;
+
 
 
 
@@ -78,15 +76,15 @@ public class HeaderBarNav extends BasePage {
         return titlesFromHeader;
     }
 
-    public boolean isMainTitleVisible() {
-        return isElementVisible(mainTitleFromHome);
+    public boolean isIconLambdaTestVisible() {
+        return isElementVisible(iconLambdaTest);
     }
 
     public void selectAllCategoriesDropdown() {
         allCategoriesDropdown.click();
     }
 
-    public List<String> getAllItemsFromCategoriesDropdown() {
+    public List<String> getAllItemsFromShopByCategoriesDropdown() {
         List<String> itemsFromAllCategories = new ArrayList<>();
         for (WebElement item : allItemsFromCategoriesDropdown) {
             String text = item.getText().trim();
@@ -96,15 +94,16 @@ public class HeaderBarNav extends BasePage {
     }
 
     public void selectShopByCategoryOption() {
-
-        waitForClickable(shopByCategoryOption).click();
+        //waitForClickable(shopByCategoryOption).click();
+        Actions actions = new Actions(driver);
+        actions.moveToElement(shopByCategoryOption).perform();
     }
 
     public List<String> getAllItemsFromShopByCategory() {
         // Espera explícita sobre la lista ya definida con @FindBy
-        wait.until(ExpectedConditions.visibilityOfAllElements(allItemsFromShopByCategory));
+        wait.until(ExpectedConditions.visibilityOfAllElements(allItemsFromCategoriesDropdown));
         List<String> copyOfItemsFromShopByCategory = new ArrayList<>();
-        for (WebElement item : allItemsFromShopByCategory) {
+        for (WebElement item : allItemsFromCategoriesDropdown) {
             String text = item.getText();
             if (!text.isEmpty()) {
                 copyOfItemsFromShopByCategory.add(text);
@@ -116,8 +115,8 @@ public class HeaderBarNav extends BasePage {
     public boolean checkAndReturnTwoProductosFromShopByCategory(String firstItem, String secondItem) {
         boolean foundFirst = false;
         boolean foundSecond = false;
-        wait.until(ExpectedConditions.visibilityOfAllElements(allItemsFromShopByCategory));
-        for (WebElement item : allItemsFromShopByCategory) {
+        wait.until(ExpectedConditions.visibilityOfAllElements(allItemsFromCategoriesDropdown));
+        for (WebElement item : allItemsFromCategoriesDropdown) {
             String text = item.getText();
             if (text.equalsIgnoreCase(firstItem)) {
                 foundFirst = true;
@@ -135,10 +134,6 @@ public class HeaderBarNav extends BasePage {
         return false;
     }
 
-    public boolean isShopByCategoryBlocked() {
-        return isElementCovered(itemVisible);
-
-    }
 
 
     public void searchAParticularProduct(String searchText) {
@@ -148,7 +143,6 @@ public class HeaderBarNav extends BasePage {
 
     public void searchANonExistProduct(String searchText) {
         searchBox.sendKeys(searchText);
-        searchBtn.click();
 
     }
 
@@ -173,19 +167,22 @@ public class HeaderBarNav extends BasePage {
     }
 
     public void selectTheLambdaTestIcon(){
-        itemVisible.click();
+        waitForClickable(iconLambdaTest).click();
     }
 
     public boolean verifyIfOneCategoryIsPresentFromShopByCategory(String category) {
         // Espera explícita sobre la lista ya definida con @FindBy
-        wait.until(ExpectedConditions.visibilityOfAllElements(allItemsFromShopByCategory));
-        for (WebElement item : allItemsFromShopByCategory) {
-            if (item.getText().contains(category)) {
-                item.click();
+        wait.until(ExpectedConditions.visibilityOf(shopByCategoryOption));
+        for (WebElement item : allItemsFromCategoriesDropdown) {
+            String text = item.getText().trim();
+            if (item.isDisplayed() && text.equalsIgnoreCase(category.trim())) {
+                waitForClickable(item).click();
                 return true;
             }
         }
         return false;
     }
+
+
 
 }

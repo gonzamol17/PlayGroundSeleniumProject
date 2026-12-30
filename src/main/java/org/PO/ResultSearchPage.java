@@ -7,7 +7,7 @@ import org.openqa.selenium.support.FindBy;
 
 public class ResultSearchPage extends BasePage {
 
-    @FindBy(css="#entry_212469>p")
+    @FindBy(css="div[id='content'] p")
     WebElement msgResult;
 
 

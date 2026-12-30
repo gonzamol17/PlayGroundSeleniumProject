@@ -14,7 +14,5 @@ public class SoftwarePage extends BaseCategoryPage {
         super(driver);
     }
 
-    public void sortedByFilter() {
 
-    }
 }
